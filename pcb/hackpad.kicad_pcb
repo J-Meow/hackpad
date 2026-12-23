@@ -11750,6 +11750,7 @@
 	(gr_rect
 		(start 62.5 73)
 		(end 124.5 141.5)
+		(radius 2)
 		(stroke
 			(width 0.05)
 			(type default)
